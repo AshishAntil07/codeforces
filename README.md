@@ -24,3 +24,6 @@ prints the output and also yanks it to output.txt.
 
 simple as that. and it then saves your current state of file(s)
 to a folder named `<problem_id>` inside the `archive` folder.
+
+It doesn't update your archive unless you specify the `--force`
+flag.
